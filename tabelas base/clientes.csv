@@ -1,0 +1,101 @@
+cliente_id,nome,idade,cidade,estado
+1,Hadassa Alves,40,Garcia da Prata,GO
+2,Henry Moura,50,Mendonça das Flores,RO
+3,Dra. Yasmin Siqueira,32,Moraes,PB
+4,Lorena Garcia,41,Pacheco,PB
+5,Lívia da Paz,59,Sá da Praia,SE
+6,Ana Sophia Gonçalves,54,Marques,SC
+7,Antony da Luz,50,Câmara do Norte,PI
+8,Sarah da Conceição,23,Pinto,TO
+9,Marcela Pastor,46,Almeida das Flores,PB
+10,Srta. Luara Gomes,55,Rodrigues,PR
+11,Maria Isis Castro,22,das Neves da Serra,PB
+12,Júlia Rocha,55,Ramos,RN
+13,Dra. Lara Martins,41,Ramos de Minas,CE
+14,Dra. Clara Mendonça,43,Barros das Pedras,SE
+15,Léo Caldeira,24,Macedo,RO
+16,Brenda Pimenta,59,da Costa,PE
+17,Melissa Teixeira,47,Albuquerque de Goiás,RO
+18,Kevin Rodrigues,33,Montenegro,PI
+19,Yago Nascimento,21,Pires,AC
+20,Laura Novaes,65,da Mata do Sul,RN
+21,Ana Cecília Sá,31,Garcia do Oeste,MA
+22,Lorena Pereira,20,da Rosa do Campo,SE
+23,Maria Flor Carvalho,23,Siqueira de Goiás,TO
+24,Sra. Emanuella Leão,32,Nunes Verde,PI
+25,Luigi Viana,26,Cavalcante,GO
+26,Maria Duarte,22,da Mota,BA
+27,Nathan Camargo,56,Cavalcanti das Pedras,BA
+28,Laís Duarte,51,Novaes de Albuquerque,TO
+29,Nicole da Rocha,44,Ferreira de Goiás,MA
+30,Srta. Maria Helena Nunes,49,Ferreira dos Dourados,GO
+31,Lucas Brito,49,Souza,AL
+32,Aurora Costela,43,Rios,DF
+33,Bianca Almeida,52,Monteiro do Galho,PI
+34,Ana Laura Siqueira,50,Oliveira da Mata,SC
+35,Liz Almeida,31,Fonseca do Oeste,DF
+36,Henry Correia,32,Cardoso,MA
+37,Ana Cecília Sampaio,42,Cassiano da Praia,RN
+38,Luara Campos,57,Novais,DF
+39,Dr. Lucas Vieira,49,Rios,SP
+40,Ester da Rosa,18,Fogaça das Pedras,PB
+41,Mirella Melo,18,Pinto do Galho,MA
+42,João Miguel Almeida,60,Rocha de Minas,AP
+43,Diogo Camargo,65,Sales,DF
+44,Emilly da Luz,34,Lima,PI
+45,Dra. Caroline Souza,26,Pastor,BA
+46,Isabella Silva,39,Silveira dos Dourados,MA
+47,Lucas Gabriel Leão,53,Ribeiro,RJ
+48,Théo Pacheco,29,Sousa da Mata,AM
+49,Ana Aparecida,51,Viana,PE
+50,Sra. Ana Clara da Rosa,29,Caldeira da Prata,PI
+51,Carlos Eduardo da Costa,53,Rios,SE
+52,Sra. Beatriz Souza,57,Sousa,AL
+53,Davi Miguel da Luz,58,Moura,AL
+54,Carolina Sá,48,Pires,MT
+55,Ana Carolina Lima,32,Cavalcante,MG
+56,Dra. Ana Vitória Lopes,32,Pereira do Amparo,SC
+57,Dr. Henry Gabriel da Paz,49,Cardoso,MS
+58,Theodoro Rocha,34,da Cruz,SC
+59,Josué Souza,54,Oliveira,PB
+60,Dr. Lucas Leão,58,Castro das Flores,RN
+61,Renan Peixoto,46,Santos de da Cruz,AC
+62,Arthur Miguel Fogaça,38,Gomes de Silveira,PI
+63,Sr. Davi Lucas Campos,45,Porto Alegre,SC
+64,Maria Helena Porto,37,Melo,PI
+65,Lorena Cassiano,29,Aparecida do Amparo,RJ
+66,Raul da Conceição,24,Rodrigues,MG
+67,Brenda Melo,44,Guerra,MA
+68,Dr. Matteo Gonçalves,44,Cirino de Albuquerque,MT
+69,Ana Laura das Neves,34,Duarte,RS
+70,Hadassa Martins,63,Jesus,RO
+71,Esther Monteiro,32,da Cruz Alegre,AC
+72,Elisa Costa,58,Dias,RJ
+73,Thomas Rodrigues,22,Montenegro das Pedras,PR
+74,Paulo Gonçalves,36,da Rocha,GO
+75,Dante Vasconcelos,38,Teixeira de Goiás,RS
+76,Rafaela Aparecida,45,Fonseca do Norte,SP
+77,Pedro Miguel Rodrigues,58,Monteiro de Cirino,RO
+78,Theodoro Azevedo,52,Fernandes,SC
+79,Henrique Costela,39,Azevedo da Serra,MT
+80,Arthur da Luz,24,Mendonça,ES
+81,Samuel Dias,45,Nogueira,BA
+82,Davi Luiz Souza,32,Sampaio,AL
+83,Sra. Caroline Souza,56,da Rocha das Pedras,PI
+84,Miguel Lima,38,Martins do Amparo,MG
+85,Dr. Ravi Lucca Pastor,35,Oliveira do Galho,RR
+86,Emanuelly Costa,38,Viana da Serra,SC
+87,Isaque Barbosa,35,Mendes,MS
+88,Isaque Cunha,56,Correia de Barros,MS
+89,Luara Abreu,32,Farias,PA
+90,Henrique Sales,44,Fonseca de Goiás,PI
+91,Camila Cavalcanti,50,Freitas,AM
+92,Srta. Clara Gomes,29,Costa,MA
+93,João Pedro Castro,23,das Neves de Lima,GO
+94,Maria Rios,64,Araújo dos Dourados,PI
+95,Josué Monteiro,18,Pires,AM
+96,Rodrigo Pacheco,42,Nogueira da Prata,RR
+97,Rebeca Pinto,50,Cassiano da Mata,MG
+98,Srta. Alexia da Mota,47,Pereira,MG
+99,Asafe Caldeira,59,Sales das Flores,MS
+100,Sr. Lorenzo Rocha,19,Macedo,ES
